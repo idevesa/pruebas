@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stranger Things</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Bebas+Neue&display=swap');
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background:#0a0a0a; color:#fff; font-family:Georgia,serif; overflow-x:hidden; }
+
+        /* HERO */
+        .hero {
+            height:100vh; display:flex; flex-direction:column;
+            align-items:center; justify-content:center; text-align:center;
+            background:radial-gradient(ellipse at center, #1a0505, #0a0a0a);
+            position:relative;
+        }
+        h1 {
+            font-family:'Cinzel',serif; font-size:clamp(2.5rem,8vw,6rem);
+            letter-spacing:10px; color:#fff;
+            text-shadow:0 0 10px #ff1744,0 0 40px #ff1744,0 0 80px #ff1744;
+            animation:flicker 3s infinite alternate;
+        }
+        .sub { color:#e63946; font-family:'Bebas Neue',cursive; font-size:1.5rem; letter-spacing:15px; margin-top:15px; }
+
+        @keyframes flicker {
+            0%,19%,21%,23%,25%,54%,56%,100% { opacity:1; }
+            20%,24%,55% { opacity:0.4; }
+        }
+
+        /* SECTIONS */
+        section { max-width:1000px; margin:0 auto; padding:60px 20px; }
+        h2 {
+            font-family:'Bebas Neue',cursive; font-size:2.5rem; color:#ff1744;
+            letter-spacing:5px; margin-bottom:30px; text-align:center;
+            text-shadow:0 0 15px rgba(255,23,68,0.5);
+        }
+
+        /* CHARACTERS */
+        .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+        .card {
+            background:#141414; border:1px solid #ff174433; border-radius:12px;
+            padding:25px; text-align:center; transition:all 0.3s;
+        }
+        .card:hover { transform:translateY(-5px); border-color:#ff1744; box-shadow:0 0 30px #ff174433; }
+        .card .icon { font-size:3rem; }
+        .card h3 { font-family:'Bebas Neue',cursive; color:#ff1744; font-size:1.4rem; letter-spacing:2px; margin:10px 0 8px; }
+        .card p { color:#999; font-size:0.9rem; line-height:1.5; }
+
+        /* FACTS */
+        .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+        .fact {
+            background:#141414; border:1px solid #ff174422; border-radius:12px;
+            padding:20px; text-align:center; transition:all 0.3s;
+        }
+        .fact:hover { border-color:#ff1744; box-shadow:0 0 20px #ff174422; }
+        .fact .num { font-family:'Bebas Neue',cursive; font-size:2.5rem; color:#ff1744; }
+        .fact .label { color:#888; font-size:0.85rem; margin-top:5px; }
+
+        /* QUOTES */
+        .quote {
+            text-align:center; font-style:italic; font-size:1.3rem;
+            color:#ccc; padding:20px; border-left:3px solid #ff1744; margin:15px 0;
+        }
+        .quote span { display:block; color:#ff1744; font-style:normal; margin-top:8px; font-size:0.9rem; }
+
+        /* FOOTER */
+        footer { text-align:center; padding:30px; color:#444; border-top:1px solid #ff174422; }
+        footer span { color:#ff1744; }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>STRANGER THINGS</h1>
+    <p class="sub">El Mundo del Rev&eacute;s</p>
+</div>
+
+<section>
+    <h2>Personajes</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">&#129504;</div>
+            <h3>Eleven</h3>
+            <p>Poderes telequin&eacute;ticos. Escap&oacute; del laboratorio de Hawkins. La heroina de la serie.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#128373;</div>
+            <h3>Jim Hopper</h3>
+            <p>Jefe de polic&iacute;a de Hawkins. Padre adoptivo de Eleven. H&eacute;roe hasta el final.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#127918;</div>
+            <h3>Mike Wheeler</h3>
+            <p>L&iacute;der del grupo. Maestro de Calabozos y Dragones. Leal hasta la muerte.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#128214;</div>
+            <h3>Dustin Henderson</h3>
+            <p>El cerebro del grupo. Humor &uacute;nico e ingenio para resolver cualquier misterio.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#9876;&#65039;</div>
+            <h3>Steve Harrington</h3>
+            <p>De chico popular a ni&ntilde;ero legendario. Su bate con clavos es ic&oacute;nico.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#128128;</div>
+            <h3>Vecna</h3>
+            <p>Henry Creel, el N&uacute;mero Uno. El arquitecto y villano definitivo del Upside Down.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Datos Alucinantes</h2>
+    <div class="facts">
+        <div class="fact"><div class="num">21</div><div class="label">Rechazos antes de Netflix</div></div>
+        <div class="fact"><div class="num">1.000+</div><div class="label">Ni&ntilde;os audicionaron</div></div>
+        <div class="fact"><div class="num">$30M</div><div class="label">Coste por episodio (T4)</div></div>
+        <div class="fact"><div class="num">286M</div><div class="label">Horas vistas en 28 d&iacute;as</div></div>
+        <div class="fact"><div class="num">#1</div><div class="label">Running Up That Hill 37 a&ntilde;os despu&eacute;s</div></div>
+        <div class="fact"><div class="num">+35%</div><div class="label">Ventas de D&amp;D tras el estreno</div></div>
+    </div>
+</section>
+
+<section>
+    <h2>Frases Legendarias</h2>
+    <div class="quote">"Friends don't lie."<span>- Eleven</span></div>
+    <div class="quote">"Mornings are for coffee and contemplation."<span>- Jim Hopper</span></div>
+    <div class="quote">"She's our friend and she's crazy!"<span>- Dustin Henderson</span></div>
+    <div class="quote">"Nobody normal ever accomplished anything meaningful in this world."<span>- Jonathan Byers</span></div>
+</section>
+
+<footer>
+    <p>Hecho con <span>&hearts;</span> desde el <span>Upside Down</span> &bull; Stranger Things &copy; Netflix</p>
+</footer>
+
+</body>
+</html>
